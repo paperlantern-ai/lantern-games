@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lantern-games"
+version = "0.1.0"
+description = "Terminal games for the idle moments between coding agent runs"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.8"
+dependencies = []
+
+[project.scripts]
+lantern = "lantern_games.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
